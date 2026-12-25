@@ -1,5 +1,10 @@
 # zjstatus-widgets
 
+> [!WARNING]
+> **This project is closed.** It is no longer used or developed: there will be
+> no new releases, fixes or security updates, and the repository is kept as a
+> read-only archive.
+
 A [meowctl](https://github.com/meowshed/meowctl) registry module — Hammerspoon Spoon that pushes system state to [zjstatus](https://github.com/dj95/zjstatus) widgets in all active Zellij sessions.
 
 ## What it pushes
